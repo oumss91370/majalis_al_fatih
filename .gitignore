@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE — WebStorm / IntelliJ
+.idea/
+
+# Claude Code local config
+.claude/
+.agents/
+skills-lock.json
+
+# Old Weebly site scrape (reference only, not to be deployed)
+majlisalfatih.weebly.com/
+
+# Temporary / root-level stray image files
+img.png
+logo-png_2-removebg-preview.png
+
+# Screenshots
+"Capture d'écran"*.png
+Capture*.png
+
+# OS
+Thumbs.db
